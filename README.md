@@ -5,18 +5,21 @@ A comprehensive web-based car trading platform built with PHP and MySQL. Auto Co
 ## Features
 
 ### For Buyers
+
 - Browse available cars with detailed listings
 - Search and filter cars by various criteria
 - View car details including images and specifications
 - User registration and authentication
 
 ### For Sellers
+
 - List cars for sale with images and descriptions
 - Manage car listings through admin panel
 - Upload multiple car images
 - Edit and delete car listings
 
 ### General Features
+
 - Responsive web design
 - Image upload and management
 - User authentication system
