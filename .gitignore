@@ -1,0 +1,37 @@
+# Auto Connect - Car Trading Platform
+# Ignore common files and directories
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# PHP specific
+*.php~
+.env
+
+# Database backups (keep the import file)
+*.sql.backup
+*.dump
+
+# Large media files (we'll commit the existing ones)
+# uploads/*.tmp
+# uploads/temp/
+
+# Node modules if any
+node_modules/
+
+# Composer dependencies
+vendor/
